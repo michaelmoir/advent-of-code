@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code-2025",
+  "version": "1.0.0",
+  "description": "Advent of Code 2025 solutions in JavaScript",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "challenge": "node src/runChallenge.js",
+    "day1:1": "npm run challenge -- --day=1 --challenge=1",
+    "day1:2": "npm run challenge -- --day=1 --challenge=2",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "advent-of-code",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
